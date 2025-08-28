@@ -52,6 +52,11 @@ Python installer. It helps to install and uninstall Python packages
 (such as Django!). For the rest of the installation, we'll use ``pip`` to
 install Python packages from the command line.
 
+Tip: On Windows, always activate your virtual environment before using pip to ensure packages are installed in the right place:
+
+``...\> project-name\Scripts\activate.bat``
+``(project-name)\> pip install Django``
+
 .. _virtualenvironment:
 
 Setting up a virtual environment
